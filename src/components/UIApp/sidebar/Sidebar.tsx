@@ -60,7 +60,7 @@ export default function Sidebar({user, profileUser}: Props) {
                                     Cerrar Sesión
                                 </Button>
                             </form>
-                          : <ItemNavLink href='/' icon={<LogInIcon />} title="Ingresar"/> 
+                          : <ItemNavLink href='/auth/login' icon={<LogInIcon />} title="Ingresar"/> 
                         }
                     </div>
                     <hr className="w-full h-px bg-gray-50 my-10"/>
